@@ -22,7 +22,7 @@
 | 3 | Wreck | 25 | Clue 2 · three rounds |
 | 4 | Chase | 35 | DC 13 stations: **3+ successes = Gap −2, 2 = −1** |
 | 5 | Boarding | 45 | *"Ask what I didn't take!"* · talk ends it |
-| 6 | The log | 20 | **Who gets it? What happens to Vane?** |
+| 6 | The log | 15 | **Who gets it? What happens to Vane?** |
 | 7 | Hearing | 15 | Odessa and Pell face to face |
 | 8 | Ripple | 5 | Report to the Order · log the session |
 

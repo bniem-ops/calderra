@@ -136,7 +136,7 @@ Vane shouts across before the first plank lands: *"Ask what I didn't take!"* **I
 
 **Talking him round** needs one thing he can believe, not a roll: the crossbow, medicine for his crew, a promise about his people, or a returning hero's word about Harrow's Ford.
 
-## 6. The log (20 min, the choice)
+## 6. The log (15 min, the choice)
 
 Hand the players a page. It lists the cove, the runs and Hargrove's mark.
 
