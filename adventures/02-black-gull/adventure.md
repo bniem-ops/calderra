@@ -55,9 +55,9 @@ Ask each player one question, and weave in one answer.
 
 ## 1. The commission (20 min, social; face)
 
-**The Order's letter** sends them to Highwater to **investigate** the Black Gull. *(Letter to be written once the adventure is final. It closes as the Order's letters do: "Use your judgment." and "Light the road; don't claim it.")*
+**The Order's letter** (see *Handouts*): Odessa has hired the Order to stop the Black Gull and find out why she's sinking grain ships.
 
-**The gap is deliberate.** The Order asks them to find out; the Compact asks them to sink her. If a player points this out, the letter is their answer.
+**The gap is deliberate.** Odessa wants answers; Pell wants the Gull sunk. The letter reminds them that the Order serves the realm, not whoever hires it.
 
 **The sit-down.** Odessa and Pell Hargrove brief them together at the Tide Hall.
 
@@ -189,3 +189,15 @@ Skip the harbour edge rolls, cut the wreck's rounds (give clue 2 and one extra),
 
 - **3–4 players:** remove two crew and the boarding's cargo boom; 2 successes closes the Gap by 2.
 - **6 players:** add three crew; 4 successes needed to close by 2.
+
+## Handouts
+
+### The Order's letter
+
+Print one per player.
+
+> *Highwater, on the Saltreach Coast. Guildmistress Odessa Reef, Speaker of the Tide Table, has asked the Order for help. The Black Gull, once the imperial navy's flagship, has sunk three grain ships this month, and the coast's bread goes down with them. The Speaker wants the Gull stopped, and she wants to know why it's happening. Report to the Tide Hall, where she and Magnate Pell Hargrove of the Old Houses will brief you.*
+>
+> *The Order serves the realm, not whoever hires it. Light the way, and use your judgment to find the best path forward.*
+>
+> *The Order thanks you. Light the road; don't claim it.*

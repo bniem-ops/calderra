@@ -8,6 +8,7 @@
 <details>
 <summary><b>Prep checklist</b></summary>
 
+- [ ] The Order's letter printed, one per player (in `adventure.md`, *Handouts*)
 - [ ] One motive question per player
 - [ ] Three tracks on the table: Gap 6, Hull 2, Morale 3
 - [ ] The log page, printed
@@ -17,7 +18,7 @@
 
 | # | Scene | Min | Don't skip |
 | --- | --- | --- | --- |
-| 1 | Commission | 20 | Order: **investigate**. Compact: **sink her** · Clue 1 spun against Vane · **Pell: 500 more for the sealed log** |
+| 1 | Commission | 20 | Letter: Odessa wants **answers**. Pell: **sink her** · Clue 1 spun against Vane · **Pell: 500 more for the sealed log** |
 | 2 | Harbour | 20 | A crack in the story · one edge roll each, DC 13 · ash-faced watcher |
 | 3 | Wreck | 25 | Clue 2 · three rounds |
 | 4 | Chase | 35 | DC 13 stations: **3+ successes = Gap −2, 2 = −1** |
