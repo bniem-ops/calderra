@@ -1,0 +1,30 @@
+# The Black Gull: DM one-pager
+
+*Scroll top to bottom as you run it. Full text: [`adventure.md`](adventure.md). Enemies: [`stat-blocks.md`](stat-blocks.md).*
+
+> [!IMPORTANT]
+> **Land two clues, free:** (1) the Gull only sinks **Hargrove's grain**; (2) **the grain is crossbows**.
+
+<details>
+<summary><b>Prep checklist</b></summary>
+
+- [ ] One motive question per player
+- [ ] Three tracks on the table: Gap 6, Hull 2, Morale 3
+- [ ] The log page, printed
+- [ ] Boarding map. *If you use Gemini, start a new chat for this map.*
+
+</details>
+
+| # | Scene | Min | Don't skip |
+| --- | --- | --- | --- |
+| 1 | Hook | 10 | Odessa: 500 gp. **Hargrove: 500 more for the sealed log** |
+| 2 | Harbour | 30 | Clue 1 · one edge roll each, DC 13 · ash-faced watcher |
+| 3 | Wreck | 25 | Clue 2 · three rounds |
+| 4 | Chase | 35 | DC 13 stations: **3+ successes = Gap −2, 2 = −1** |
+| 5 | Boarding | 45 | *"Ask what I didn't take!"* · talk ends it |
+| 6 | The log | 20 | **Who gets it? What happens to Vane?** |
+| 7 | Ripple | 5 | Log the session |
+
+**Chase hazards:** 1 stern gun (Hull) · 2 squall (Morale) · 3 the Teeth (Hull) · 4+ fog (Morale)
+
+**Running long:** shorten the wreck, end the chase after round 3, or open the boarding at the parley.

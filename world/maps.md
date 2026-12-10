@@ -19,7 +19,7 @@ Add "square grid, 5-foot squares, no text labels" so they work on the TV.
 | Map | Prompt |
 | --- | --- |
 | Harrow's Ford | Top-down battle map, north at the top. A fast river runs east to west across the middle. In the centre, a long bridge with a timber plank deck on squat stone piers. On the south bank, a small village behind a low fence, a timber gate at the bridge's south end, and a watermill on the riverbank at the village's west edge. A small stone landing at the bridge's south end with a timber shed tucked under the deck. On the north bank, a war camp of hide tents west of the road. A shallow rocky wading place downstream to the west, marked by an old stone post. Reeds along both banks; a road leading north into fog. |
-| The Black Gull | Top-down battle map, two sailing warships side by side at sea, planks and grappling lines between them, open water, rocks to one side. |
+| The Black Gull | Top-down battle map, two wooden sailing ships side by side at sea, decks fully visible, boarding planks and grappling lines between them; one ship larger, with a raised stern cabin, a cargo boom and hanging ropes; open water, jagged rocks to one side, light fog. No people, no text. |
 | Mount Kharag lair | Top-down battle map, a volcanic cavern with lava channels, piles of gold coins, a raised stone ledge, a narrow tunnel entrance. |
 | The Regent's Vault | Top-down floor plan, palace vault level with a guard room, three locked chambers, a narrow service corridor and a hidden drain exit. |
 | Millhaven coliseum | Top-down battle map, a small round stone arena overgrown with dark, dead vines and roots, a dug pit in the centre, festival banners, village rooftops beyond the walls. |
