@@ -17,13 +17,13 @@ cold_open: "The Saltreach Compact will pay a fortune to whoever sinks the Black 
 
 *A D&D 5e one-shot. 5 players, level 5, about 3 hours. One uncommon item each. Running order: [`dm-one-pager.md`](dm-one-pager.md). Enemies: [`stat-blocks.md`](stat-blocks.md).*
 
-> **Premise.** The Compact wants the Black Gull sunk. The man pushing hardest for it, Magnate Pell Hargrove, wants her captain's log even more. The Gull has been sinking Hargrove's "grain" ships, and the grain is crossbows.
+> **Premise.** The Order sends the party to investigate the Black Gull. The Compact wants her sunk. The man pushing hardest for it, Magnate Pell Hargrove, wants her captain's log even more. The Gull has been sinking Hargrove's "grain" ships, and the grain is crossbows.
 
 ## The two things the table must learn
 
 Both are given freely. No roll can hide them.
 
-1. **The Gull only hits one kind of cargo:** grain shipped by House Hargrove. *(Scene 2.)*
+1. **The Gull only hits one kind of cargo:** grain shipped by House Hargrove. It sounds like villainy: a pirate drowning bread in wartime. *(Scene 1.)*
 2. **The grain is weapons.** *(Scene 3.)*
 
 The log then answers the last question: who they're for.
@@ -53,17 +53,25 @@ Ask each player one question, and weave in one answer.
 - **Muscle:** Who taught you to swim, or why can't you?
 - **Support:** Who do you light a lamp for?
 
-## 1. Hook (10 min)
+## 1. The commission (20 min, social; face)
 
-The Tide Hall, shouting. A grain factor slams a splintered nameboard on the Speaker's table: the third ship this month. Odessa hires the Lantern-sworn: sink the Black Gull or bring her in. 500 gp, paid on proof.
+**The Order's letter** sends them to Highwater to **investigate** the Black Gull. *(Letter to be written once the adventure is final. It closes as the Order's letters do: "Use your judgment." and "Light the road; don't claim it.")*
 
-**Choice I** comes at once. Hargrove catches them on the steps and offers 500 gp more, privately, for the captain's log, sealed. Taking it, refusing it and lying about it all work. Write down which.
+**The gap is deliberate.** The Order asks them to find out; the Compact asks them to sink her. If a player points this out, the letter is their answer.
 
-## 2. The harbour (30 min, social; face)
+**The sit-down.** Odessa and Pell Hargrove brief them together at the Tide Hall.
 
-At the Barnacle, a waterfront tavern. Everyone gets one conversation. Hargrove's clerk drinks in the corner, watching who they talk to.
+- **Free (clue 1), spun against Vane:** he sinks grain ships and nothing else. *"People will starve this winter, and he is putting their bread on the seabed."*
+- **Odessa** wants proof she can show the Table.
+- **Pell** wants her sunk: *"What is there to investigate?"* The Compact pays 500 gp on proof she is finished.
 
-- **Free (clue 1):** a sailor off a sunk ship says Vane let a salt-fish boat and a wool cog pass the same morning. *"He only wants the grain. Hargrove's grain."* Vane put every sailor in boats first.
+**Choice I.** Afterwards Pell catches them alone and offers 500 gp more for the captain's log, sealed. Taking it, refusing it and lying about it all work. Write down which.
+
+## 2. The harbour (20 min, social)
+
+At the Barnacle, a waterfront tavern. Everyone gets one conversation. Pell's clerk drinks in the corner, watching who they talk to.
+
+- **A crack in the story:** a sailor off a sunk ship says Vane let a salt-fish boat and a wool cog pass the same morning, and put every sailor in boats first. *"He only wants Hargrove's grain."*
 - **Roll for an edge** (DC 13, one roll each, best use of the role):
 
 | Who | Doing what | Edge in the chase |
@@ -76,7 +84,7 @@ At the Barnacle, a waterfront tavern. Everyone gets one conversation. Hargrove's
 
 - **Rumour from another region:** a sailor fished a Regency sun banner out of a river mouth, *"clean through with an axe."*
 - **Lamp in a window:** Mags keeps a stern lamp lit. A Millhaven carter's cousin told her what the lamps are for.
-- **Ashen presence:** as they cast off, someone with grey ash on their face watches from Hargrove's pier, then is gone. Don't explain it.
+- **Ashen presence:** as they cast off, someone with grey ash on their face watches from Pell's pier, then is gone. Don't explain it.
 
 ## 3. The wreck (25 min, exploration; brain and sneak)
 
@@ -140,17 +148,24 @@ Mags puts food out. Hargrove's cutter is an hour behind. **Who gets the log?**
 
 **Choice II: Vane.** Reach law hangs pirates at the tideline. Do they hand him over, let him go, or make it part of the deal?
 
-## 7. The ripple (5 min)
+## 7. The hearing (15 min)
 
-| The log goes to | `realm_peace` | `saltreach` | What happens |
-| --- | --- | --- | --- |
-| **Odessa** | +1 | +1 | Hargrove falls; the Compact splits, and the arms slow |
-| **Hargrove** | −1 | 0 | He pays; the arms keep flowing |
-| **Everyone** (read out or posted) | 0 | −1 | The Pretender loses his supply line; the Tide Table tears itself apart |
+Back at the Tide Hall, the Table packed, Odessa in the chair and Pell expecting a hanging. The party says what happened and what they will show. Vane's fate is settled here too, unless they settled it at sea.
 
-- **Gull sunk without anyone reading it:** the bounty is paid, the arms keep flowing, `realm_peace` −1.
-- **Vane lives and goes free:** a pirate ship owes the Order a favour.
-- **Hargrove learns they read it:** his name goes in the ledger as an enemy for The Feast of Banners.
+| The log goes to | In the room | `realm_peace` | `saltreach` | Later |
+| --- | --- | --- | --- | --- |
+| **Everyone** (read out) | Uproar; Pell's name goes on the Wreck Wall | 0 | −1 | The arms stop; the Compact splits |
+| **Odessa**, privately | Pell walks out smiling | +1 | +1 | She takes him apart quietly, and wants a favour |
+| **Pell** | He pays and burns it | −1 | 0 | The arms keep flowing |
+| **Nobody reads it** | The heroes are cheered | −1 | 0 | The crossbows turn up in the Pretender's army |
+
+- **Crate but no log:** they can accuse Pell of smuggling, but can't show who the weapons are for.
+- **Vane:** hanged at the tideline, held as a witness, or "escapes" and owes the Order a favour.
+- **Pell learns they read it:** he is an enemy at The Feast of Banners.
+
+## 8. The ripple (5 min)
+
+The party reports to the Order, closing what the letter opened. Read what changed in Calderra, then log the session.
 
 ## Clever shortcuts (plan for them)
 
@@ -168,7 +183,7 @@ Let a good idea skip a scene. The cost is a consequence, not a block.
 
 ## If you're running long
 
-Cut the wreck's rounds (give clue 2 and one extra), end the chase after round 3, or start the boarding at the parley.
+Skip the harbour edge rolls, cut the wreck's rounds (give clue 2 and one extra), end the chase after round 3, or start the boarding at the parley.
 
 ## Scaling
 

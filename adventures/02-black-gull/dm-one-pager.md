@@ -17,13 +17,14 @@
 
 | # | Scene | Min | Don't skip |
 | --- | --- | --- | --- |
-| 1 | Hook | 10 | Odessa: 500 gp. **Hargrove: 500 more for the sealed log** |
-| 2 | Harbour | 30 | Clue 1 · one edge roll each, DC 13 · ash-faced watcher |
+| 1 | Commission | 20 | Order: **investigate**. Compact: **sink her** · Clue 1 spun against Vane · **Pell: 500 more for the sealed log** |
+| 2 | Harbour | 20 | A crack in the story · one edge roll each, DC 13 · ash-faced watcher |
 | 3 | Wreck | 25 | Clue 2 · three rounds |
 | 4 | Chase | 35 | DC 13 stations: **3+ successes = Gap −2, 2 = −1** |
 | 5 | Boarding | 45 | *"Ask what I didn't take!"* · talk ends it |
 | 6 | The log | 20 | **Who gets it? What happens to Vane?** |
-| 7 | Ripple | 5 | Log the session |
+| 7 | Hearing | 15 | Odessa and Pell face to face |
+| 8 | Ripple | 5 | Report to the Order · log the session |
 
 **Chase hazards:** 1 stern gun (Hull) · 2 squall (Morale) · 3 the Teeth (Hull) · 4+ fog (Morale)
 
